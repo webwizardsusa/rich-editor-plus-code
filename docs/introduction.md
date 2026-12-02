@@ -59,5 +59,5 @@ plain.
 ## Requirements
 
 - PHP 8.3 or later
-- Rich Editor Plus 0.2 or later (`webwizardsusa/filament-rich-editor-plus`), with Filament 5
+- Rich Editor Plus 0.2 or 0.7 (`webwizardsusa/filament-rich-editor-plus`), with Filament 5
 - Phiki 2.2 or later, installed with the package

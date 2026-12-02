@@ -16,7 +16,7 @@ rendered content is highlighted on the server with [Phiki](https://github.com/ph
 and the page that shows the content needs no JavaScript to highlight it. The plugin takes the place of the core code
 block, and content stored before keeps working.
 
-Requires PHP 8.3+ and Rich Editor Plus 0.2+ (Filament 5).
+Requires PHP 8.3+ and Rich Editor Plus 0.2 or 0.7 (Filament 5).
 
 ```bash
 composer require webwizardsusa/rich-editor-plus-code
