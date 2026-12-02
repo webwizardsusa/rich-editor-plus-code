@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.3](https://github.com/webwizardsusa/rich-editor-plus-code/compare/v0.1.2...v0.1.3) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** allow Rich Editor Plus 0.7 ([#10](https://github.com/webwizardsusa/rich-editor-plus-code/issues/10)) ([dca9e25](https://github.com/webwizardsusa/rich-editor-plus-code/commit/dca9e259b3119c3e3cc1b042202f406402d5d52c))
+
 ## [0.1.2](https://github.com/webwizardsusa/rich-editor-plus-code/compare/v0.1.1...v0.1.2) (2026-11-17)
 
 
